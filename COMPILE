@@ -1,0 +1,2 @@
+gcc uart_ringbuffer.c -o uart_demo
+./uart_demo
